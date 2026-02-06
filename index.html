@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Práctica 1 JavaScript</title>
+
+    <!-- Enlace al JavaScript Externo -->
+    <script src="script.js"></script>
+</head>
+<body>
+
+    <!-- Botón JavaScript Interno -->
+    <button onclick="saludarUsuario()">Práctica 1: Interno</button>
+
+
+    <!-- Botón JavaScript Externo -->
+    <button onclick="mostrarMensaje()">Práctica 2: Externo</button>
+
+
+    <!-- JavaScript Inline -->
+    <button onclick="alert('Hola, este es el trabajo de javaScript Inline definitivamente no me gusto tanto')">Práctica 3: Inline</button>
+
+    <!-- JavaScript Interno -->
+    <script>
+    function saludarUsuario() {
+        let nombre = prompt("¿Cuál es tu nombre?");
+        alert("Hola hola, " + nombre + "!");
+        console.log("El usuario ingresó: " + nombre);
+    }
+    </script>
+
+</body>
+</html>
